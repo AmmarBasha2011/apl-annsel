@@ -3,7 +3,7 @@
  "package": "annsel",
  "version": "1.0.0",
  "title": "مكتبة annsel للغة APL",
- "description": "مكتبة annsel للغة APL. كلمات عربية للغة APL تلف حزمة annsel.",
+ "description": "تحديد وفلترة بيانات AnnData بأسماء عربية: التجميع، والتوصيل، والاختيار بأسلوب DataFrame.",
  "entry": "annsel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
